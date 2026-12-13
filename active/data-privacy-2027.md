@@ -1,4 +1,4 @@
-# Data privacy & Access Control Policy (2026 Draft)
+# Data privacy & Access Control Policy (2027 Active)
 
 ## Access Review Cadence
 - Production database credentials are rotated every 90 days.
